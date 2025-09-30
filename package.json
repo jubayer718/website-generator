@@ -1,0 +1,8 @@
+{
+  "name": "bulk-react-site-generator",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node build-sites.js"
+  }
+}
